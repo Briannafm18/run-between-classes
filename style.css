@@ -35,3 +35,13 @@ h2 { color: var(--navy); font-size: 32px; line-height: 1.2; margin: 10px 0 15px;
 footer { background-color: var(--navy); color: white; text-align: center; padding: 20px; font-size: 13px; }
 footer p { margin: 3px 0 0; }
 @media (max-width: 700px) { .hero { grid-template-columns: 1fr; } .hero-art { height: 200px; } .feature-grid { grid-template-columns: 1fr; } .hero-copy { padding: 25px; } h2 { font-size: 27px; } }
+
+footer a { color: white; }
+.site-nav a[aria-current="page"] { text-decoration: underline; }
+.schedule { background: white; padding: 24px; margin-top: 24px; border-radius: 9px; }
+table { width: 100%; border-collapse: collapse; }
+caption { text-align: left; padding: 8px; }
+th, td { padding: 12px; border: 1px solid #a9bda8; text-align: left; }
+th { background: var(--navy); color: white; }
+tr:nth-child(even) { background: #e3ebe1; }
+.feature-number { color: #42604e; }
